@@ -34,8 +34,56 @@ jobs:
         uses: stats-organization/github-readme-stats-action@v2
         with:
           card: pin
-          options: username=${{ github.repository_owner }}&repo=GitHub-Card-Creator
+          options: username=${{ github.repository_owner }}&repo=GitHub-Card-Creator&bg_color=0,A9E43A,01C45B&theme=graywhite&hide_border=true
           path: profile/GitHub-Card-Creator.svg
+          token: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Generate ChromeOS Recovery Image Downloader pin card
+        uses: stats-organization/github-readme-stats-action@v2
+        with:
+          card: pin
+          options: username=${{ github.repository_owner }}&repo=ChromeOS-Recovery-Image-Downloader&bg_color=0,A9E43A,01C45B&theme=graywhite&hide_border=true
+          path: profile/ChromeOS-Recovery-Image-Downloader.svg
+          token: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Generate Ashura in S1DisASM pin card
+        uses: stats-organization/github-readme-stats-action@v2
+        with:
+          card: pin
+          options: username=${{ github.repository_owner }}&repo=Ashura-in-S1DisASM&bg_color=0,A9E43A,01C45B&theme=graywhite&hide_border=true
+          path: profile/Ashura-in-S1DisASM.svg
+          token: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Generate Ashura in S2DisASM pin card
+        uses: stats-organization/github-readme-stats-action@v2
+        with:
+          card: pin
+          options: username=${{ github.repository_owner }}&repo=Ashura-in-S2DisASM&bg_color=0,A9E43A,01C45B&theme=graywhite&hide_border=true
+          path: profile/Ashura-in-S2DisASM.svg
+          token: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Generate Ashura in Sonic Crackers DisASM pin card
+        uses: stats-organization/github-readme-stats-action@v2
+        with:
+          card: pin
+          options: username=${{ github.repository_owner }}&repo=Ashura-in-Sonic-Crackers-DisASM&bg_color=0,A9E43A,01C45B&theme=graywhite&hide_border=true
+          path: profile/Ashura-in-Sonic-Crackers-DisASM.svg
+          token: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Generate Lahiri ISO Flasher pin card
+        uses: stats-organization/github-readme-stats-action@v2
+        with:
+          card: pin
+          options: username=AbhyudayadityaStudios&repo=LahiriISOFlasher&bg_color=0,A9E43A,01C45B&theme=graywhite&hide_border=true
+          path: profile/LahiriISOFlasher.svg
+          token: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Generate Official Website pin card
+        uses: stats-organization/github-readme-stats-action@v2
+        with:
+          card: pin
+          options: username=${{ github.repository_owner }}&repo=mytaditya.github.io&bg_color=0,A9E43A,01C45B&theme=graywhite&hide_border=true
+          path: profile/website-mytaditya.svg
           token: ${{ secrets.GITHUB_TOKEN }}
           
       - name: Commit cards
