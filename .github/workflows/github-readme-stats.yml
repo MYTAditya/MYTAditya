@@ -29,6 +29,15 @@ jobs:
 
           path: profile/top-langs.svg
           token: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Generate GitHub Card Creator pin card
+        uses: stats-organization/github-readme-stats-action@v2
+        with:
+          card: pin
+          options: username=${{ github.repository_owner }}&repo=GitHub-Card-Creator
+          path: profile/GitHub-Card-Creator.svg
+          token: ${{ secrets.GITHUB_TOKEN }}
+          
       - name: Commit cards
         run: |
           git config user.name "github-actions[bot]"
