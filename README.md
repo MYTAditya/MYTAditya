@@ -12,11 +12,26 @@
 
 <!-- Skill Icons by syvixor: https://github.com/syvixor/skills-icons -->
 ![Skills Icons](https://skills.syvixor.com/api/icons?i=html,css3,python,typescript,javascript,grok,x,xaml,termux,mysql,windows,microsoftaccess,microsoftexcel,yaml,scratch,adobephotoshop,android,youtube,androidstudio,aseprite,batch,linuxmint,visualstudiocode,gitbash,githubcopilot,github,githubpages,githubactions,vercel,hugo,markdown,c,capcut,brave,csv,googlechrome,adobeacrobat,aseprite,deepseek,discord,electron,gmail,googlegemini,googledrive,inkscape,linux,msdos,openvpn,peazip,protonvpn,sql,steam,svg,tailwindcss,toml,unity,veracrypt,virtualbox,bolt,vite,react,vue,claudeai,googlecolaboratory,reddit,gimp,7zip,bash,eslint,git,json,makecode,notepadplusplus,nodejs,obs,powershell,regex,shizuku,virustotal,vlc,protonmail,protonpass&perline=15&radius=85)
- 
+
+### My Projects
+
+<!-- GitHub Readme Stats Action by stats-organization: https://github.com/stats-organization/github-readme-stats-action -->
+[![mytaditya.github.io](./profile/mytaditya.github.io.svg)](https://github.com/MYTAditya/mytaditya.github.io)
+[![LahiriISOFlasher](./profile/LahiriISOFlasher.svg)](https://github.com/AbhyudayadityaStudios/LahiriISOFlasher)
+[![GitHub Card Creator](./profile/GitHub-Card-Creator.svg)](https://github.com/MYTAditya/GitHub-Card-Creator)
+[![ChromeOS Recovery Image Downloader](./profile/ChromeOS-Recovery-Image-Downloader.svg)](https://github.com/MYTAditya/ChromeOS-Recovery-Image-Downloader)
+[![Ashura in Sonic Crackers Disassembly](./profile/Ashura-in-Sonic-Crackers-DisASM.svg)](https://github.com/MYTAditya/Ashura-in-Sonic-Crackers-DisASM)
+[![Ashura in Sonic 1 Disassembly](./profile/Ashura-in-S1DisASM.svg)](https://github.com/MYTAditya/Ashura-in-S1DisASM)
+[![Ashura in Sonic 2 Disassembly](./profile/Ashura-in-S2DisASM.svg)](https://github.com/MYTAditya/Ashura-in-S2DisASM)
+
 ### My Stats
 
 <!-- GitHub Profile Views Counter by Anton Komarev (antonkomarev): https://github.com/antonkomarev/github-profile-views-counter -->
-![](https://komarev.com/ghpvc/?username=mytaditya&style=for-the-badge&label=PROFILE+VIEWS)  <!-- shields by Shields.io (badges): https://github.com/badges/shields --> ![](https://img.shields.io/github/stars/MYTAditya?style=for-the-badge&logo=GitHub&color=01c45b) ![](https://img.shields.io/github/followers/MYTAditya?style=for-the-badge&logo=GitHub&color=a9e43a) ![](https://img.shields.io/reddit/user-karma/combined/MYTAdityaOfficial?style=for-the-badge&color=31F6E1&logo=reddit&logoColor=white)
+![](https://komarev.com/ghpvc/?username=mytaditya&style=for-the-badge&label=PROFILE+VIEWS)
+<!-- shields by Shields.io (badges): https://github.com/badges/shields -->
+![](https://img.shields.io/github/stars/MYTAditya?style=for-the-badge&logo=GitHub&color=01c45b)
+![](https://img.shields.io/github/followers/MYTAditya?style=for-the-badge&logo=GitHub&color=a9e43a)
+![](https://img.shields.io/reddit/user-karma/combined/MYTAdityaOfficial?style=for-the-badge&color=31F6E1&logo=reddit&logoColor=white)
 
 <!-- GitHub Immortality by IceEnd: https://github.com/IceEnd/github-immortality -->
 ![Github Immortality](https://github-immortality.vercel.app/api?username=mytaditya&theme=dark)
