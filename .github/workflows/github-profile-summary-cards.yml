@@ -1,0 +1,39 @@
+name: GitHub-Profile-Summary-Cards
+
+on:
+  schedule:
+    - cron: "5 0 * * *"
+  workflow_dispatch:
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    name: generate-github-profile-summary-cards
+    permissions:
+      contents: write
+
+    steps:
+      - uses: actions/checkout@v4
+      - uses: vn7n24fzkq/github-profile-summary-cards@release
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        with:
+          USERNAME: ${{ github.repository_owner }}
+          BRANCH_NAME: "master"
+          UTC_OFFSET: 05.30
+          AUTO_PUSH: false
+          THEME: "midnight_purple"
+          ANIMATION: "draw"
+      - name: Move files to profile folder
+        run: |
+          mkdir -p profile
+          cp -rf profile-summary-card-output/* profile/
+          rm -rf profile-summary-card-output
+      - name: Commit & Push
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add -A .
+          if git commit -m "generated"; then
+            git push
+          fi
