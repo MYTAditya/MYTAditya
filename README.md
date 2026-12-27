@@ -60,11 +60,11 @@
 ![GitHub Streak](./profile/streak.svg)
 
 <!-- GitHub Profile Summary Cards by Casper (vn7n24fzkq): https://github.com/vn7n24fzkq/github-profile-summary-cards -->
-![GitHub Summary](./profile/midnight_purple/0-profile-details.svg)
+![GitHub Summary](./profile/0-profile-details.svg)
 
-![GitHub Summary Repos Per Lang](./profile/midnight_purple/1-repos-per-language.svg) ![GitHub Summary Most Commit Lang](./profile/midnight_purple/2-most-commit-language.svg)
+![GitHub Summary Repos Per Lang](./profile/1-repos-per-language.svg) ![GitHub Summary Most Commit Lang](./profile/2-most-commit-language.svg)
  
-![GitHub Summary Stats](./profile/midnight_purple/3-stats.svg) ![GitHub Summary Indian Time](./profile/midnight_purple/4-productive-time.svg)
+![GitHub Summary Stats](./profile/3-stats.svg) ![GitHub Summary Indian Time](./profile/4-productive-time.svg)
  
 <!-- GitAnimals by git-goods: https://github.com/git-goods/gitanimals -->
 ![GitAnimals Pet](https://render.gitanimals.org/lines/MYTAditya?pet-id=844859918580849057)
