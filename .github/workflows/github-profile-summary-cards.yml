@@ -24,10 +24,12 @@ jobs:
           AUTO_PUSH: false
           THEME: "midnight_purple"
           ANIMATION: "draw"
-      - name: Move files to profile folder
+      - name: Remove README and move midnight_purple files to profile
         run: |
+          rm -f profile-summary-card-output/README.md
+          rm -f profile-summary-card-output/midnight_purple/README.md
           mkdir -p profile
-          cp -rf profile-summary-card-output/* profile/
+          cp -f profile-summary-card-output/midnight_purple/*.svg profile/
           rm -rf profile-summary-card-output
       - name: Commit & Push
         run: |
