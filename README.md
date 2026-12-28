@@ -1,7 +1,7 @@
 # Hi guys! It's me, Aditya!
 
 <!-- The banner is distributed under CC-BY-SA-4.0 -->
-<img width="1000" height="296" alt="Official Banner" src="https://github.com/user-attachments/assets/adb9c341-1853-427a-99af-7adb1d5008ee" />
+<img width="1000" height="296" alt="Official Banner" src="https://github.com/user-attachments/assets/fc6af5db-a014-4b11-9ced-3e53577de1e0" />
 
 <img width="1000" height="5" alt="---" src="https://www.animatedimages.org/data/media/562/animated-line-image-0386.gif" />
 
